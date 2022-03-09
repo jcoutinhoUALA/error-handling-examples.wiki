@@ -1,5 +1,3 @@
-Welcome to the error-handling-examples wiki!
-
 La idea del repositorio sería debatir sobre diferentes maneras en las que implementamos, usamos y manipulamos errores en nuestros códigos.
 
 El objetivo es que los ejemplos sean **pragmáticos** (lo usado en la vida real), independiente de la teoría.
