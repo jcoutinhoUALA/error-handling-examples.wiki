@@ -4,4 +4,4 @@ El objetivo es que los ejemplos sean **pragmáticos** (lo usado en la vida real)
 
 **Luego podemos debatir desde un punto de vista técnico y encontrar un balance entre teoría y práctica planteando las ventajas y desventajas que vemos de cada ejemplo**
 
-Para ello veremos de armar secciones aquí en el repositorio para debatir cada ejemplo
+Para ello podremos tener en la sección [Issues](https://github.com/jcoutinhoUALA/error-handling-examples/issues) un tema abierto de debate por cada ejemplo de implementación
